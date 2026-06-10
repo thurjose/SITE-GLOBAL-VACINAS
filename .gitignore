@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Editores
+.vscode/
+.idea/
+
+# Backups / temporários
+*.bak
+*~
+
+# Imagens originais (backup local — não vai para o deploy)
+images/_originais/
